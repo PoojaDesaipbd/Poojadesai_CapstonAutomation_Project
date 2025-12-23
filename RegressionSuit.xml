@@ -1,0 +1,29 @@
+
+<suite name ="regression suit"  parallel="tests">
+	<test name ="testing on chrome">
+		<parameter name ="browser" value="chrome"></parameter>
+		<classes>
+			<class name="final_package.Class_1"/>
+			<class name="final_package.Class_2"/>
+			<class name="final_package.Classsss3"/>
+			<class name="final_package.Class_4"/>
+			<class name="final_package.Class_5f"/>
+		</classes>
+	</test>
+	
+	
+	
+	<test name ="testing on firefox">
+		<parameter name ="browser" value="firefox"></parameter>
+		<classes>
+			<class name="final_package.Class_1"/>
+			<class name="final_package.Class_2"/>
+			<class name="final_package.Classsss3"/>
+			<class name="final_package.Class_4"/>
+			<class name="final_package.Class_5f"/>
+		</classes>
+	</test>
+</suite>
+
+
+

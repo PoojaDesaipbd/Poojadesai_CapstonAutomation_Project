@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+<suite parallel="tests" name="Failed suite [regression suit]">
+  <test thread-count="5" parallel="tests" name="testing on chrome(failed)">
+    <parameter name="browser" value="chrome"/>
+    <classes>
+      <class name="final_package.Class_5f">
+        <methods>
+          <include name="quit"/>
+          <include name="launch"/>
+          <include name="ts1"/>
+        </methods>
+      </class> <!-- final_package.Class_5f -->
+    </classes>
+  </test> <!-- testing on chrome(failed) -->
+  <test thread-count="5" parallel="tests" name="testing on firefox(failed)">
+    <parameter name="browser" value="firefox"/>
+    <classes>
+      <class name="final_package.Class_5f">
+        <methods>
+          <include name="quit"/>
+          <include name="launch"/>
+          <include name="ts1"/>
+        </methods>
+      </class> <!-- final_package.Class_5f -->
+    </classes>
+  </test> <!-- testing on firefox(failed) -->
+</suite> <!-- Failed suite [regression suit] -->
